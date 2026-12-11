@@ -978,5 +978,35 @@
         "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/84935/concilia-contagem-zera-multas-e-juros-para-regularizacao-de-dividas-dos-contribuintes/",
         "data": "2026-12-10",
         "pontuacao": 60
+    },
+    {
+        "id": 99,
+        "investimento": 67,
+        "fase": "Construção",
+        "titulo": "“Concilia Contagem” zera multas e juros...",
+        "fonte": "Portal Contagem",
+        "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/84935/concilia-contagem-zera-multas-e-juros-para-regularizacao-de-dividas-dos-contribuintes/",
+        "data": "2026-12-11",
+        "pontuacao": 60
+    },
+    {
+        "id": 100,
+        "investimento": 65,
+        "fase": "Contratação",
+        "titulo": "Feirão de Empregos acontece neste...",
+        "fonte": "Portal Contagem",
+        "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85228/feirao-de-empregos-acontece-neste-sabado-1212-com-mais-de-250-vagas-exclusivas",
+        "data": "2026-12-11",
+        "pontuacao": 65
+    },
+    {
+        "id": 101,
+        "investimento": 72,
+        "fase": "Construção",
+        "titulo": "CIEMG empossa nova diretoria para a gestão 2027-2030 - FIEMG",
+        "fonte": "FIEMG",
+        "url": "https://www.fiemg.com.br/noticias/ciemg-empossa-nova-diretoria-para-a-gestao-2027-2030/",
+        "data": "10/12/2026",
+        "pontuacao": 140
     }
 ]
