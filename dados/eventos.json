@@ -1008,5 +1008,15 @@
         "url": "https://www.fiemg.com.br/noticias/ciemg-empossa-nova-diretoria-para-a-gestao-2027-2030/",
         "data": "10/12/2026",
         "pontuacao": 140
+    },
+    {
+        "id": 102,
+        "investimento": 67,
+        "fase": "Construção",
+        "titulo": "“Concilia Contagem” zera multas e juros...",
+        "fonte": "Portal Contagem",
+        "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/84935/concilia-contagem-zera-multas-e-juros-para-regularizacao-de-dividas-dos-contribuintes/",
+        "data": "2026-12-12",
+        "pontuacao": 60
     }
 ]
