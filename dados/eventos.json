@@ -1048,5 +1048,25 @@
         "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/84935/concilia-contagem-zera-multas-e-juros-para-regularizacao-de-dividas-dos-contribuintes/",
         "data": "2026-12-15",
         "pontuacao": 60
+    },
+    {
+        "id": 106,
+        "investimento": 67,
+        "fase": "Construção",
+        "titulo": "“Concilia Contagem” zera multas e juros...",
+        "fonte": "Portal Contagem",
+        "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/84935/concilia-contagem-zera-multas-e-juros-para-regularizacao-de-dividas-dos-contribuintes/",
+        "data": "2026-12-16",
+        "pontuacao": 60
+    },
+    {
+        "id": 107,
+        "investimento": 58,
+        "fase": "Anunciado",
+        "titulo": "Balanço 2023-2026: Região Metropolitana de Belo Horizonte lidera atração de investimentos em infraestrutura no estado de Minas Gerais",
+        "fonte": "Agência Minas",
+        "url": "https://www.agenciaminas.mg.gov.br/noticia/balanco-2023-2026-regiao-metropolitana-de-belo-horizonte-lidera-atracao-de-investimentos-em-infraestrutura-no-estado-de-minas-gerais",
+        "data": "2026-12-16",
+        "pontuacao": 170
     }
 ]

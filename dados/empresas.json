@@ -465,7 +465,7 @@
         "id": 67,
         "nome": "correios",
         "primeira_aparicao": "2026-10-23",
-        "ultima_atualizacao": "2026-12-15",
+        "ultima_atualizacao": "2026-12-16",
         "investimentos": []
     },
     {
@@ -487,6 +487,13 @@
         "nome": "mrv",
         "primeira_aparicao": "2026-11-22",
         "ultima_atualizacao": "2026-11-22",
+        "investimentos": []
+    },
+    {
+        "id": 71,
+        "nome": "wabtec",
+        "primeira_aparicao": "2026-12-16",
+        "ultima_atualizacao": "2026-12-16",
         "investimentos": []
     }
 ]
